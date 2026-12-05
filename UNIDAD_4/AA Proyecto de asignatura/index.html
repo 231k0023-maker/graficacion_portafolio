@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Centro de datos y de ciberseguridad 3D</title>
+
+    <link rel="stylesheet" href="./style.css">
+
+   
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.js",
+            "three/examples/jsm/": "https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/",
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"
+        }
+    }
+    </script>
+</head>
+
+<body>
+
+    <canvas id="lienzo"></canvas>
+
+    <div id="panel-controles">
+
+        <div class="encabezado-panel">
+            <span class="indicador"></span>
+            <strong>Centro de datos y de ciberseguridad 3D</strong>
+            <span class="estado">SISTEMA ACTIVO</span>
+        </div>
+
+        <div class="guia-teclas">
+            <strong>CONTROLES:</strong>
+            WASD para caminar · Ratón para mirar · Clic para interactuar
+        </div>
+
+        <div class="grupo-botones">
+
+            <button id="boton-libre" class="activo">
+                Exploración Libre
+            </button>
+
+            <button id="boton-guiado">
+                Iniciar Recorrido Guiado
+            </button>
+
+        </div>
+
+        <div class="instruccion-panel">
+            Acércate a las estaciones para conocer las tecnologías
+            y conversar con los ingenieros.
+        </div>
+
+    </div>
+
+    <div id="tarjeta-informativa" class="oculta">
+
+        <button id="boton-cerrar" aria-label="Cerrar">✕</button>
+
+        <div class="etiqueta-tarjeta">
+            INFORMACIÓN DE LA ESTACIÓN
+        </div>
+
+        <h2 id="titulo-pieza">Área de Desarrollo</h2>
+
+        <p id="descripcion-pieza">
+            Tecnologías y herramientas de Ingeniería en Sistemas Computacionales.
+        </p>
+
+    </div>
+
+   
+    <script type="module" src="./main.js"></script>
+
+</body>
+</html>
